@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">StudySync</string>
+    <style name="Theme.StudySync" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
